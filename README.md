@@ -47,7 +47,7 @@ A responsive mini LinkedIn-style community platform built as part of the Full St
 ### ✅ User Authentication
 - Register / Login using Email & Password (Firebase)
 - Protected routes
-- JWT-based session (server-side fallback)
+
 
 ### 📰 Public Post Feed
 - Create text-only posts
@@ -59,12 +59,4 @@ A responsive mini LinkedIn-style community platform built as part of the Full St
 - View posts created by the user
 - Edit your bio and profile details
 
----
 
-## 🧪 Demo User Credentials
-
-> Use the below credentials to explore the platform without registration:
-
-```txt
-Email: demo.user@gmail.com
-Password: Demo@123
